@@ -13,4 +13,17 @@ estoy
 Si pinto todo el calendario del año tambien pinta el dia en el que estoy
 
 
+//////////////////////////////////////
+
+Mejorar el css
+
+Cuando pones un dato mal te pone el label en rojo , si lo pones bien en verde
+
+cuando salgan todos los meses del año que salga arriba que es del año que has puesto, no en cada mes
+
+cuando pones solo el año que en el boton te salga imprimir todos los años
+cuando pones el mes y el año que te salga en el boton imprimir solo un mes
+
+
+
 
